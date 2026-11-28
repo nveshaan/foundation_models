@@ -1,6 +1,6 @@
 # Foundation Models
 
-This repo contains a checklist of open-weight foundation models explored through visualization, interpretability, and analysis of their behaviour and embeddings. The models are used as released (no fine-tuning), so the focus stays on what the pretrained weights have learned. It is the companion to [deep_learning](https://github.com/nveshaan/deep_learning), where the underlying components are implemented from first principles.
+This repo contains a checklist of open-weight foundation models explored through visualization, interpretability, and analysis of their behaviour and embeddings. The models are used as released (no fine-tuning), so the focus stays on what the pretrained weights have learned. It is the companion to [deep_learning](https://github.com/nveshaan/deep_learning), where the underlying components are implemented from first principles and pairs with [nano_llm](https://github.com/nveshaan/nano_llm), where the components of LLMs are implemented at a nano scale.
 
 > For a better experience with notebooks, it is recommended to view the repository at
 > https://nbviewer.org/github/nveshaan/foundation_models/tree/main/
